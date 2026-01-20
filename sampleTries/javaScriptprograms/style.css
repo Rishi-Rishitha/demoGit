@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Grocery Billing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Grocery Billing</h2>
+
+<table border="1" cellpadding="5">
+    <tr><th>ID</th><th>Item Name</th><th>Price</th><th>Qty</th></tr>
+
+    <tr><td>1</td><td>Rice</td><td>60</td>
+        <td><input type="number" id="r" value="0"></td>
+    </tr>
+    <tr><td>2</td><td>Sugar</td><td>45</td>
+        <td><input type="number" id="s" value="0"></td>
+    </tr>
+    <tr><td>3</td><td>Milk</td><td>55</td>
+        <td><input type="number" id="m" value="0"></td>
+    </tr>
+    <tr>
+        <td>4</td><td>Oil</td><td>145</td>
+        <td><input type="number" id="o" value="0"></td>
+    </tr
+</table><br>
+
+<button onclick="bill()">Generate Bill</button>
+
+<h3 id="result"></h3>
+
+<script src="script.js"></script>
+</body>
+</html>

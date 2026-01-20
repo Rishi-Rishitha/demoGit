@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Event Registration</title>
+
+</head>
+<body style="font-family:Arial;background-color: #f0f4f8; padding: 20px;">
+
+    <h1><ins>Local Community Center</ins></h1>
+    <div class="form-container">
+    <h2>Event Registration</h2>
+    <form>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required /><br>
+
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username" required /><br>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" required /><br><br>
+
+      <label for="password">Choose a password:</label>
+      <input type="password" placeholder="Enter your password" required /><br><br>
+      
+      <label for="event">Choose Event:</label>
+      <select id="event" name="event">
+        <option value="">--Select--</option>
+        <option value="workshop">Workshop</option>
+        <option value="seminar">Seminar</option>
+        <option value="volunteering">Volunteering</option><br>
+      </select>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+</body>
+</html>

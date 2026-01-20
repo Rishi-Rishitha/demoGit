@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Price Estimator</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+        .container {
+            width: 350px;
+            padding: 20px;
+            border: 1px solid #888;
+            border-radius: 8px;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, select, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+        #result {
+            font-size: 18px;
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Travel Price Estimator</h2>
+
+    <label>User Name:</label>
+    <input type="text" id="username" placeholder="Enter your name">
+
+    <label>Mobile Number:</label>
+    <input type="text" id="mobile" placeholder="Enter mobile number">
+
+    <label>From Place:</label>
+    <select id="from">
+        <option value="">Select</option>
+        <option value="Hyderabad">Hyderabad</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Bangalore">Bangalore</option>
+        <option value="Mumbai">Mumbai</option>
+    </select>
+
+    <label>To Place:</label>
+    <select id="to">
+        <option value="">Select</option>
+        <option value="Hyderabad">Hyderabad</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Bangalore">Bangalore</option>
+        <option value="Mumbai">Mumbai</option>
+    </select>
+
+    <button onclick="calculatePrice()">Calculate Price</button>
+
+    <p id="result"></p>
+</div>
+
+<script>
+    // Simple travel price list (in Rs)
+    const priceList = {
+        "Hyderabad-Chennai": 1500,
+        "Hyderabad-Bangalore": 1200,
+        "Hyderabad-Mumbai": 1800,
+        "Chennai-Bangalore": 1000,
+        "Chennai-Mumbai": 2000,
+        "Bangalore-Mumbai": 1500
+    };
+
+    function calculatePrice() {
+        const name = document.getElementById("username").value;
+        const mobile = document.getElementById("mobile").value;
+        const from = document.getElementById("from").value;
+        const to = document.getElementById("to").value;
+
+        if (!name || !mobile || !from || !to) {
+            alert("Please fill all fields.");
+            return;
+        }
+
+        if (from === to) {
+            document.getElementById("result").innerHTML = "From and To places cannot be same!";
+            return;
+        }
+
+        const key1 = from + "-" + to;
+        const key2 = to + "-" + from;
+
+        let price = priceList[key1] || priceList[key2];
+
+        if (price) {
+            document.getElementById("result").innerHTML =
+                "Estimated Price: ₹" + price;
+        } else {
+            document.getElementById("result").innerHTML =
+                "Price not available for selected route.";
+        }
+    }
+</script>
+
+</body>
+</html>
+

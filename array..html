@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title> Array </title>
+</head>
+<body>
+
+
+  <p id="demo"></p>
+
+  <script>
+    // Create an array
+    let fruits = ["Apple", "Banana", "Mango", "Orange"];
+
+    // Access elements
+    let firstFruit = fruits[0];   // Apple
+    let lastFruit = fruits[fruits.length - 1]; // Orange
+
+    // Add a new fruit
+    fruits.push("Grapes");
+
+    // Display array
+    document.getElementById("demo").innerHTML =
+      "Fruits: " + fruits.join(", ") +
+      "<br>First Fruit: " + firstFruit +
+      "<br>Last Fruit: " + lastFruit;
+  </script>
+
+</body>
+</html>

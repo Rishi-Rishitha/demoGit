@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Store</title>
+<style>
+  body
+ nav{
+  background-color:darkcyan;
+  overflow: hidden;
+}
+
+nav a, .dropbtn {
+  float: left;
+  color: rgb(183, 212, 139);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+nav a:hover, .dropdown:hover .dropbtn {
+  background-color:royalblue;
+}
+
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color:burlywood;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color:brown;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: rgb(222, 129, 112);
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 50px;
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="#">About Us</a>
+
+  <div class="dropdown">
+    <button class="dropbtn">Product Category</button>
+    <div class="dropdown-content">
+      <a href="dress.html">Dress</a>
+      <a href="mobiles.html">Mobiles</a>
+      <a href="grocery.html">Grocery</a>
+    </div>
+  </div>
+
+  <a href="login.html" style="float:right">Login</a>
+</nav>
+
+<h2>Welcome to Our Product Store</h2>
+<p style="text-align:center;">Select a category from the dropdown to explore products.</p>
+
+</body>
+</html>

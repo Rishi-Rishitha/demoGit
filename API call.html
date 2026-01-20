@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple API Call Example</title>
+</head>
+<body>
+
+    <h2>API Call Demo</h2>
+    <button onclick="getUser()">Get User Data</button>
+
+    <p id="result"></p>
+
+    <script>
+        function getUser() {
+            const url = "https://jsonplaceholder.typicode.com/users/10";
+
+            fetch(url)
+                .then(response => response.json())
+                .then(data => {
+                    document.getElementById("result").innerHTML =
+                        "Name: " + data.name + "<br>" +
+                        "Email: " + data.email + "<br>" +
+                        "City: " + data.address.city;
+                })
+                .catch(error => {
+                    document.getElementById("result").innerHTML = "Error fetching data";
+                    console.error("Error:", error);
+                });
+        }
+    </script>
+
+</body>
+</html>

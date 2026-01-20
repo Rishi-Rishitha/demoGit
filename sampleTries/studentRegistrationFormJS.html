@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form Using JavaScript Array (For Loop)</title>
+    <style>
+        body { font-family: Arial; margin: 20px; }
+        table { border-collapse: collapse; width: 60%; margin-top: 20px; }
+        th, td { border: 1px solid #333; padding: 8px; text-align: center; }
+        th { background-color: #009879; color: white; }
+        input { margin: 5px 0; padding: 5px; width: 200px; }
+        button { padding: 6px 12px; }
+    </style>
+</head>
+<body>
+
+<h2>Student Registration Form</h2>
+
+<form id="studentForm">
+    <label>Student ID:</label><br>
+    <input type="text" id="sid" required><br>
+
+    <label>Student Name:</label><br>
+    <input type="text" id="sname" required><br>
+
+    <label>CGPA:</label><br>
+    <input type="text" id="scgpa" required><br><br>
+
+    <button type="submit">Add Student</button>
+</form>
+
+<table id="studentTable">
+    <tr>
+        <th>Student ID</th>
+        <th>Name</th>
+        <th>CGPA</th>
+    </tr>
+</table>
+
+<script>
+    // Array to Store Student Data
+    let students = [];
+
+    // FORM SUBMIT EVENT
+    document.getElementById("studentForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        // Get Values
+        let id = document.getElementById("sid").value;
+        let name = document.getElementById("sname").value;
+        let cgpa = document.getElementById("scgpa").value;
+
+        // Push into array
+        students.push({
+            id: Number(id),
+            name: name,
+            cgpa: Number(cgpa)
+        });
+
+        // Display table
+        displayStudents();
+
+        // Clear form
+        document.getElementById("studentForm").reset();
+    });
+
+    // Display Function — Using FOR LOOP
+    function displayStudents() {
+        let table = document.getElementById("studentTable");
+
+        // Reset table header
+        table.innerHTML = `
+            <tr>
+                <th>Student ID</th>
+                <th>Name</th>
+                <th>CGPA</th>
+            </tr>`;
+
+        // Use for loop to add student rows
+        for (let i = 0; i < students.length; i++) {
+            table.innerHTML += `
+                <tr>
+                    <td>${students[i].id}</td>
+                    <td>${students[i].name}</td>
+                    <td>${students[i].cgpa}</td>
+                </tr>`;
+        }
+    }
+</script>
+
+</body>
+</html>

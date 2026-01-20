@@ -1,0 +1,19 @@
+body {
+    background-color: blueviolet;
+    font-family: Arial,sans-serif;
+}
+h1 {
+    color: bisque;
+    text-align: center;
+}
+p {
+    color:yellow;
+    font-size: 18px;
+}
+button {
+    background-color: black;
+    color: aliceblue;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}

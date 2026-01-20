@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>For...in Loop Example</h3>
+<p id="output2"></p>
+
+<script>
+    let student = {name:"Ravi", age:21, course:"JavaScript"};
+    let result = "";
+
+    for(let key in student){
+        result += key + " : " + student[key] + "<br>";
+    }
+
+    document.getElementById("output2").innerHTML = result;
+</script>
+
+</body>
+</html>

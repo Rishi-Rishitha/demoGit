@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Array Example</title>
+</head>
+<body>
+  <h2>JavaScript Array Example</h2>
+
+  <p id="demo"></p>
+
+  <script>
+    // Create an array
+    let friends = ["Apple", "Bhoggu", "Chambu"];
+
+    // Access elements
+    let firstFriend = friends[0];   // Apple
+    let lastFriend = friends[friends.length - 1]; // Chambu
+
+    // Add a new friend
+    friends.push("Sib");
+
+    // Display array
+    document.getElementById("demo").innerHTML =
+      "Friends: " + friends.join(", ") +
+      "<br>First Friend: " + firstFriend +
+      "<br>Last Friend: " + lastFriend;
+  </script>
+
+</body>
+</html>

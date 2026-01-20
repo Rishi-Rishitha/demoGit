@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Loop Example</title>
+</head>
+<body>
+  <h2>JavaScript For Loop Example</h2>
+
+  <p id="demo"></p>
+
+  <script>
+    // Step 1: Create an array
+    let fruits = ["Apple", "Banana", "Mango", "Orange"];
+
+    // Step 2: Create an empty string to store output
+    let text = "";
+
+    // Step 3: Use a for loop to go through all elements
+    for (let i = 0; i < fruits.length; i++) {
+      text += fruits[i] + "<br>";   // "<br>" adds a new line in HTML
+    }
+
+    // Step 4: Display the result in the webpage
+    document.getElementById("demo").innerHTML = text;
+  </script>
+
+</body>
+</html>
